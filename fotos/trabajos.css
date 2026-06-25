@@ -1,0 +1,96 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#111;
+    color:white;
+    font-family:Arial, sans-serif;
+    padding:40px;
+}
+
+
+h1{
+    text-align:center;
+    margin-bottom:40px;
+}
+
+.proyecto{
+    display:flex;
+    align-items:center;
+    gap:30px;
+
+    background:#1d1d1d;
+    margin-bottom:25px;
+    padding:20px;
+    border-radius:15px;
+}
+
+.imagen{
+    width:300px;
+    border-radius:10px;
+}
+
+.descripcion{
+    flex:1;
+}
+
+.descripcion h2{
+    margin-bottom:10px;
+}
+
+.descripcion p{
+    line-height:1.6;
+}
+.contacto{
+    margin-top:60px;
+    padding:30px;
+    background:#1d1d1d;
+    border-radius:15px;
+}
+
+.contacto h2{
+    margin-bottom:20px;
+    text-align:center;
+}
+
+.contacto form{
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
+
+.contacto input,
+.contacto textarea{
+    padding:10px;
+    border:none;
+    border-radius:10px;
+    font-size:14px;
+}
+
+.contacto button{
+    padding:12px;
+    border:none;
+    border-radius:10px;
+    background:white;
+    color:black;
+    cursor:pointer;
+    font-weight:bold;
+}
+
+.contacto button:hover{
+    background:#ccc;
+}
+.ubicacion{
+    margin-top:40px;
+    padding:20px;
+    background:#1d1d1d;
+    border-radius:15px;
+}
+
+.ubicacion h2{
+    text-align:center;
+    margin-bottom:15px;
+}

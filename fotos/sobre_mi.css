@@ -1,0 +1,89 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    width:100%;
+    height:100vh;
+
+    background-image:url("fondo_1.png");
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+
+    overflow:hidden;
+
+    position:relative;
+
+    opacity:0;
+    animation:fadeIn 0.8s ease forwards;
+}
+
+@keyframes fadeIn{
+    from{ opacity:0; }
+    to{ opacity:1; }
+}
+
+
+
+.lupa{
+    position:absolute;
+    top:50px;
+    left:-450px;
+    width:1100px;
+    z-index:10;
+}
+
+
+
+.yo{
+    position:absolute;
+    bottom:-100px;
+    right:700px;
+    width:1200px;
+    z-index:5;
+}
+
+
+
+.texto1{ position:absolute; top:0px; left:780px; width:750px; }
+.texto2{ position:absolute; top:100px; left:850px; width:300px; }
+.texto3{ position:absolute; top:150px; left:1150px; width:350px; }
+.texto4{ position:absolute; top:195px; left:750px; width:750px; }
+.texto5{ position:absolute; top:310px; left:650px; width:450px; }
+.texto6{ position:absolute; top:340px; left:1130px; width:390px; }
+.texto7{ position:absolute; top:520px; left:1150px; width:380px; }
+
+
+
+.redes{
+   .instagram,
+.gmail{
+    width:50px;
+    cursor:pointer;
+    transition:transform 0.2s ease;
+}
+
+.instagram:hover,
+.gmail:hover{
+    transform:scale(1.1);
+}
+}
+
+.instagram,
+.gmail{
+    width:80px;
+    cursor:pointer;
+    transition:transform 0.2s ease;
+}
+
+.instagram:hover,
+.gmail:hover{
+    transform:scale(1.1);
+}
+
+.gmail{
+    margin-left:20px;
+}
